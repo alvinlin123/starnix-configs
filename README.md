@@ -12,4 +12,5 @@ ln -sfn ~/apps/starnix-configs/herdr/config.toml ~/.config/herdr/config.toml
 ```
 mkdir -p ~/.claude
 ln -sfn ~/apps/starnix-configs/claude/settings.json ~/.claude/settings.json
+ln -sfn ~/apps/starnix-configs/claude/CLAUDE.md ~/.claude/CLAUDE.md
 ```
