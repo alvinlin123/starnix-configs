@@ -3,6 +3,12 @@
 These rules apply in every repository and override any task-level instruction
 that seems to allow otherwise.
 
+
+## Documentation Boundaries
+- **`README.md` (Human-only):** Keep strictly for human onboarding, setup, architecture overview, and usage examples. Never add AI agent constraints, CLI test flags, or prompt guardrails here.
+- **`CLAUDE.md` & `AGENTS.md` (Agent-only):** Put all build/test commands, style rules, "do not touch" directories, and verification steps here. Keep instructions concise, imperative, and token-efficient.
+- **Sync rule:** If you update project commands or coding rules, update `CLAUDE.md` (and `AGENTS.md` if present) rather than `README.md`.
+
 ## Git workflow
 
 - **Always sync before starting work.** Before touching any file, check out
