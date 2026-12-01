@@ -3,20 +3,6 @@
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
   },
   "model": "claude-fable-5-2",
-  "hooks": {
-    "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "python3 ~/.claude/skills/iren-technical-interviews-scheduling/scripts/git-sync-hook.py",
-            "timeout": 20,
-            "statusMessage": "Checking interview skill repo"
-          }
-        ]
-      }
-    ]
-  },
   "enabledPlugins": {
     "mattpocock-skills@claude-plugins-official": true,
     "humanizer@humanizer": true
